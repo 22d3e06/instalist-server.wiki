@@ -4,6 +4,7 @@ Alább megtalálhatóak a választott feladatok listája, a hozzájuk tartozó w
 
 Feladatok rövid leírása és link a hozzájuk tartozó Issue-kra, a feladatok saját wiki oldalán található.
 
+
 1. fázis: CI és statikus ellenőrzés
 
 Feladat 1: [CI beüzemelése TravisCI használatával](https://github.com/22d3e06/instalist-server/wiki/TravisCI)
