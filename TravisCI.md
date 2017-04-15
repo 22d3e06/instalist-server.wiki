@@ -1,10 +1,12 @@
-Feladat 1: CI beüzemelése TravisCI használatával
+## Feladat 1: CI beüzemelése TravisCI használatával
 
 Issue: https://github.com/22d3e06/instalist-server/issues/1
 
 Elkészítette: Pohubi Zoltán László (EYJIX1)
 
 Ellenőrizte:
+
+***
 
 Leírás:
 Gyakorlati anyag és a TravisCI saját dokumentációja alapján létrehoztam a lokális repo klónomban a '.travis.yml' fájlt, amit aztán egy commitban feltöltöttem. Erre a commitra már lefutott kapásból egy sikeres Travis build. ([commit](https://github.com/22d3e06/instalist-server/commit/75bc54bedce3f141b0b98eb07a0d582ecfe9433d), [TravisCI](https://travis-ci.org/22d3e06/instalist-server/builds/221869456))
