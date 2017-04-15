@@ -1,0 +1,1 @@
+Feladat 1: CI beüzemelése TravisCI használatával
