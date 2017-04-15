@@ -3,3 +3,7 @@
 Alább megtalálhatóak a választott feladatok listája, a hozzájuk tartozó wiki linkekkel együtt.
 
 Feladatok rövid leírása és link a hozzájuk tartozó Issue-kra, a feladatok saját wiki oldalán található.
+
+1. fázis: CI és statikus ellenőrzés
+
+Feladat 1: CI beüzemelése TravisCI használatával
