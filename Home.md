@@ -13,4 +13,4 @@ Feladatok rövid leírása és link a hozzájuk tartozó Issue-kra, a feladatok 
 
 Feladat 1: [CI beüzemelése TravisCI használatával](https://github.com/22d3e06/instalist-server/wiki/TravisCI)
 
-Feladat 2: [SonarQube beüzemelése és hibák javítása](https://https://github.com/22d3e06/instalist-server/wiki/SonarQube)
+Feladat 2: [SonarQube beüzemelése és hibák javítása](https://github.com/22d3e06/instalist-server/wiki/SonarQube)
