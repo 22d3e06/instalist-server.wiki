@@ -1,5 +1,5 @@
 Issue:  
-Elkészítette: Huszti Dorottya (F9MLB3)
+Elkészítette: Huszti Dorottya (F9MLB3)  
 Ellenőrizte: 
 
 ***
