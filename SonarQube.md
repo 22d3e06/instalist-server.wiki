@@ -1,4 +1,4 @@
-Issue: 
+Issue: [https://github.com/22d3e06/instalist-server/issues/2](https://github.com/22d3e06/instalist-server/issues/2)  
 Elkészítette: Huszti Dorottya (F9MLB3)  
 Ellenőrizte: 
 
