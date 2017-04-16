@@ -1,4 +1,4 @@
-Issue: 
+Issue:  
 Elkészítette: Huszti Dorottya (F9MLB3)
 Ellenőrizte: 
 
