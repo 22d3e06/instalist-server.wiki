@@ -16,3 +16,5 @@ Az ellenőrzés eredménye azt mutatta, hogy a kódban nincsen bug és sérülé
 Ezen kívül még azt is kimutatta az ellenőrzés, hogy a kód 8.3%-a duplikáció, ami 9 db duplikált blokkot jelent.
 
 Végül az eszköz által jelzett code smellek egy részét javítottam, hogy javítsam a kód minőségét:
+* code smellek száma 181-ről 158-ra csökkent
+* márcsak a kód 7.4%-a duplikáció, ami a duplikált blokkok számának csökkenését jelenti
