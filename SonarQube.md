@@ -15,4 +15,4 @@ Az ellenőrzés eredménye azt mutatta, hogy a kódban nincsen bug és sérülé
 
 Ezen kívül még azt is kimutatta az ellenőrzés, hogy a kód 8.3%-a duplikáció, ami 9 db duplikált blokkot jelent.
 
-Végül az eszköz által jelzett hibákat javítottam:
+Végül az eszköz által jelzett code smellek egy részét javítottam, hogy javítsam a kód minőségét:
