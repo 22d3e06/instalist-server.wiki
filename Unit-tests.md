@@ -11,4 +11,5 @@ Ellenőrzés:
 Viszont a model osztályokra nem létezett külön unit test, ami miatt az ezekben az osztályokban fellépő nem elvárt működés máshol kerülne jelzésre.
 
 Új unit tesztek nélküli Coveralls report: [link](https://coveralls.io/builds/11316484)
+
 Új unit tesztekkeli Coveralls report: [link](https://coveralls.io/builds/11332022)
