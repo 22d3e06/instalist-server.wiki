@@ -16,3 +16,5 @@ Feladat 1: [CI beüzemelése TravisCI használatával](https://github.com/22d3e0
 Feladat 2: [SonarQube beüzemelése és hibák javítása](https://github.com/22d3e06/instalist-server/wiki/SonarQube)
 
 Feladat 3: [Unit tesztek](https://github.com/22d3e06/instalist-server/wiki/Unit-tests)
+
+Feladat 4: [Teszt lefedettség](https://github.com/22d3e06/instalist-server/wiki/Test-coverage)
