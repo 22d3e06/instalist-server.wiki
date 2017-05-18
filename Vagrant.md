@@ -11,4 +11,4 @@ Elkészítette: Matkovics Gábor (LAXFOA)
 [Git](https://git-scm.com/) telepítése után, a Git ssh-jának helyét hozzáadtam a PATH rendszerváltozóhoz. Ezután a virtuális géphez létrehoztam ssh kapcsolatot, és a /vagrant mappában eléhetőek voltak a projekt fájljai.
 
 A fájlok és mappák listázása a virtuális Ubuntuban Vagranttal:
-![](http://imgur.com/x3bGECr)
+![](http://i.imgur.com/x3bGECr.png)
