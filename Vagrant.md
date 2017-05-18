@@ -1,3 +1,12 @@
 Issue: https://github.com/22d3e06/instalist-server/issues/7
 
 Elkészítette: Matkovics Gábor (LAXFOA)
+
+***
+
+[Vagrant](https://www.vagrantup.com/) telepítése után, hozzáadtam a projekthez egy Vagrantfile-t.
+
+[VirtualBox](https://www.virtualbox.org/) telepítése után beállítottam box-nak (base image-nek) a "hashicorp/precise64" nevű Ubuntu box-ot.
+
+[Git](https://git-scm.com/) telepítése után, a Git ssh-jának helyét hozzáadtam a PATH rendszerváltozóhoz. Ezután a virtuális géphez létrehoztam ssh kapcsolatot, és a /vagrant mappában eléhetőek voltak a projekt fájljai.
+
